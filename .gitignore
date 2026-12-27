@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+# Environment / secrets (keep the .example templates)
+.env
+.env.*
+!.env.example
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+*.sqlite3-*
+# Logs
+*.log
+npm-debug.log*
+# Large media / archives
+*.mp4
+*.zip
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

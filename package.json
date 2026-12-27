@@ -1,0 +1,35 @@
+{
+    "name": "panino-sandwich-co",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@fontsource-variable/dm-sans": "^5.3.1",
+        "@fontsource/anton": "^5.3.1",
+        "framer-motion": "^15.0.2",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "react-router-dom": "^7.18.7"
+    },
+    "devDependencies": {
+        "@tailwindcss/oxide-wasm32-wasi": "^4.3.5",
+        "@tailwindcss/vite": "^4.3.5",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^4.7.0",
+        "sharp": "^0.35.6",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^7.0.2",
+        "vite": "^6.4.6"
+    },
+    "overrides": {
+        "rollup": "npm:@rollup/wasm-node@^4",
+        "esbuild": "npm:esbuild-wasm@^0.25",
+        "lightningcss": "npm:lightningcss-wasm@^1"
+    }
+}
