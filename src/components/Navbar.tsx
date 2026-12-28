@@ -21,7 +21,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-mist bg-white">
       <nav className="wrap grid h-[72px] grid-cols-[1fr_auto] items-center gap-4 lg:grid-cols-[1fr_auto_1fr]" aria-label="Main">
         <Link to="/" className="justify-self-start" aria-label="Panino Sandwich Co. home">
-          <img src="/images/logo.png" alt="Panino Sandwich Co." width={397} height={254} className="h-14 w-auto rounded-md" />
+          <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Panino Sandwich Co." width={397} height={254} className="h-14 w-auto rounded-md" />
         </Link>
         <ul className="hidden gap-9 lg:flex">
           {links.map((l) => (

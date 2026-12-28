@@ -61,7 +61,7 @@ export default function CartDrawer() {
             </div>
             {count === 0 ? (
               <div className="grid flex-1 place-content-center justify-items-center gap-4 p-8 text-center">
-                <FoodImage src="/images/sandwich.webp" alt="" className="w-56" />
+                <FoodImage src={`${import.meta.env.BASE_URL}images/sandwich.webp`} alt="" className="w-56" />
                 <p className="display text-3xl">Nothing here yet.</p>
                 <p className="text-ink/70">Your next break deserves better than an empty bag.</p>
                 <Link to="/menu" onClick={close} className="btn btn-green">Browse the menu</Link>

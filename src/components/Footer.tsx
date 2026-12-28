@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="bg-ink text-white">
       <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
         <div>
-          <img src="/images/logo.png" alt="Panino Sandwich Co." width={397} height={254} className="w-44 rounded-lg" />
+          <img src={`${import.meta.env.BASE_URL}images/logo.png`} alt="Panino Sandwich Co." width={397} height={254} className="w-44 rounded-lg" />
           <p className="mt-5 max-w-xs text-white/70">Order ahead and collect at the Panino counter on campus. No delivery.</p>
         </div>
         <nav aria-label="Footer">

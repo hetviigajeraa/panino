@@ -41,10 +41,10 @@ export interface Product {
 const unsplash = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=80`
 
 export const images = {
-  panini: '/images/panini.webp',
-  sandwich: '/images/sandwich.webp',
-  shake: '/images/shake.webp',
-  cake: '/images/cake.webp',
+  panini: `${import.meta.env.BASE_URL}images/panini.webp`,
+  sandwich: `${import.meta.env.BASE_URL}images/sandwich.webp`,
+  shake: `${import.meta.env.BASE_URL}images/shake.webp`,
+  cake: `${import.meta.env.BASE_URL}images/cake.webp`,
   hotCoffee: unsplash('1541167760496-1628856ab772'),
   icedCoffee: unsplash('1461023058943-07fcbe16d735'),
   coldBrew: unsplash('1517701550927-30cf4ba1dba5'),
