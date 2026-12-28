@@ -1,5 +1,7 @@
 # Panino
 
+[![checks](https://github.com/hetviigajeraa/panino/actions/workflows/checks.yml/badge.svg)](https://github.com/hetviigajeraa/panino/actions/workflows/checks.yml)
+
 Order from the classroom, collect when the lecture ends. A pre-order concept for the café at my college.
 
 ![Panino home page](docs/screenshots/home.webp)
